@@ -6,4 +6,29 @@ It uses their grades and personal interests to give each student personalized re
 
 The project was built as a graduation project. It combines machine learning with a modern web application to recommend suitable majors and show students the career paths and jobs that go with each major.
 
+## Features
+- User registration and login
+- User profile management
+- Academic score calculation
+- Interests survey
+- AI-based university major recommendations
+- Career paths and job opportunities for each recommended major
+- Arabic and English language support
+
+## How It Works
+1. Register and log in.
+2. Complete the personal profile.
+3. Enter academic scores. The weighted score is 40% Tahsili, 30% Qiyas, and 30% high school GPA.
+4. Answer the Yes/No interests survey.
+5. Receive AI-powered major recommendations.
+6. Explore career paths and jobs for each major.
+
+## Machine Learning
+The recommendation model is a Random Forest classifier. It takes the survey answers and predicts the most suitable majors, with a probability for each one.
+
+- Accuracy: 99%
+- Macro Average F1-Score: 94%
+- Weighted Average F1-Score: 99%
+
+
 
