@@ -15,6 +15,28 @@ The project was built as a graduation project. It combines machine learning with
 - Career paths and job opportunities for each recommended major
 - Arabic and English language support
 
+## System Screenshots
+
+### Home Page
+![Home Arabic](IMG_9743.jpeg)
+![Home English](IMG_9744.jpeg)
+
+### Login & Sign Up
+![Login](IMG_9745.jpeg)
+![Sign Up](IMG_9746.jpeg)
+
+### Profile & Academic Data
+![Profile](IMG_9747.jpeg)
+![Academic Data](IMG_9748.jpeg)
+
+### Interests Survey & Recommendations
+![Survey](IMG_9749.jpeg)
+![Recommendations](IMG_9750.jpeg)
+
+### Career Path
+![Career Path](IMG_9751.jpeg)
+
+
 ## How It Works
 1. Register and log in.
 2. Complete the personal profile.
