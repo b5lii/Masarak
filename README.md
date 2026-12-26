@@ -30,5 +30,18 @@ The recommendation model is a Random Forest classifier. It takes the survey answ
 - Macro Average F1-Score: 94%
 - Weighted Average F1-Score: 99%
 
+## Technologies Used
+- **Frontend:** HTML5, CSS3, JavaScript, Bootstrap
+- **Backend:** PHP, MySQL
+- **Machine Learning:** Python, Scikit-learn, Pandas, NumPy
 
+## Future Improvements
+- Add the academic scores to the model
+- Add more Saudi universities
+- Personalized career roadmap
+- Mobile application
+
+## Team
+Graduation Project, King Khalid University.
+Developed by the Masarak Team.
 
